@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpellSense AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🧠 SpellSense AI</h1>
+
+        <p>AI Powered Dynamic Spell Checker</p>
+
+        <textarea id="inputText" placeholder="Type text with spelling mistakes..."></textarea>
+
+        <div class="buttons">
+
+            <button onclick="checkSpelling()">
+                Check Spelling
+            </button>
+
+            <button onclick="clearText()" class="clearBtn">
+                Clear
+            </button>
+
+        </div>
+
+        <div class="result">
+            <h2>Corrected Text</h2>
+
+            <p id="resultText">
+                Your corrected text will appear here...
+            </p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
